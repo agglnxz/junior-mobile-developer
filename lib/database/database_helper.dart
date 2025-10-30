@@ -20,7 +20,7 @@ class DatabaseHelper {
     final dbPath = await getDatabasesPath();
     final path = join(dbPath, filePath);
 
-    // Jangan hapus database setiap kali dijalankan
+    // perintah menghapus database jika dibutuhkan
       //await deleteDatabase(path);
 
     return await openDatabase(path, version: 1, onCreate: _createDB);

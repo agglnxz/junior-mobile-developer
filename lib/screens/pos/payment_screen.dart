@@ -84,8 +84,8 @@ class _PaymentScreenState extends State<PaymentScreen> {
     final newTransactionId = await DatabaseHelper.instance.createTransaction(
       widget.cart,
       widget.totalAmount,
-      _locationText!,
-      widget.user.id!, // gunakan lokasi yang sudah diambil
+      _locationText!, // gunakan lokasi yang sudah diambil
+      widget.user.id!, 
     );
 
     setState(() {
